@@ -892,7 +892,7 @@ function ConvertTo-HtmlReport {
         .content {
             width: 1000px;
             margin: 0 auto;
-            padding: 1em 0;
+            padding: 1em 2em;
         }
 
         .section {
